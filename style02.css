@@ -1,0 +1,29 @@
+.titulo{
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.contevid{
+    border: 2px solid red;
+    padding: 6px;
+}
+.section-title {
+      color: #008080;
+      font-weight: bold;
+      text-align: center;
+      margin: 40px 0 20px 0;
+    }
+    .card-destino {
+      min-height: 150px;
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .footer {
+      background-color: #3e2dd3;
+      color: white;
+      padding: 40px 0;
+    }
+    .footer h5 {
+      font-weight: bold;
+    }

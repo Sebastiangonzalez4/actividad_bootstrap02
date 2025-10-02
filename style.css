@@ -1,0 +1,30 @@
+.titulo{
+color: rgba(226, 23, 23, 0.633);
+font-family: Arial, Helvetica, sans-serif;
+text-align: center;
+ padding-top: .75rem;
+  padding-bottom: .75rem;
+  background-color: rgba(112.520718, 44.062154, 249.437846, .15);
+  border: 1px solid rgba(112.520718, 44.062154, 249.437846, .3);
+}
+
+.contevid{
+    border: 2px solid rgb(41, 152, 204);
+    padding: 6px;
+     padding: .75rem;
+  margin-bottom: 1.5rem;
+  background-color: rgba(112.520718, 44.062154, 249.437846, .15);
+  border: 1px solid rgba(112.520718, 44.062154, 249.437846, .3);
+}
+.fondo{
+background-color: rgba(229, 53, 4, 0.15);
+  border: 1px solid rgba(112.520718, 44.062154, 249.437846, .3);
+  padding: 30px;
+}
+
+.container-xxlfondo{
+background-color: salmon;
+border: 2px solid rgba(0, 9, 12, 0.25); 
+ width: 100%;
+ 
+}
